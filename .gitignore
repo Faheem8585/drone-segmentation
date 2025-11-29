@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# System
+.DS_Store
+
+# Data (Too large for GitHub)
+data/
+*.zip
+
+# Outputs
+outputs/*.pth
+outputs/overlays_real/
+# Keep the report, but overlays might be too many. 
+# Let's keep the report.
+
+# IDE
+.vscode/
+.idea/
